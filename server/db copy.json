@@ -1,0 +1,107 @@
+{
+  "actividades": [
+    { "idActividad": 1, "nombre": "Yoga", "descripcion": "Clases de relajación y flexibilidad" },
+    { "idActividad": 2, "nombre": "Spinning", "descripcion": "Entrenamiento cardiovascular" },
+    { "idActividad": 3, "nombre": "Crossfit", "descripcion": "Entrenamiento funcional intensivo" }
+  ],
+
+  "entrenadores": [
+    { "idEntrenador": 1, "nombre": "María López", "telefono": "1122334455", "email": "maria@example.com", "certificacion": "Fitness Pro", "activo": true },
+    { "idEntrenador": 2, "nombre": "Juan Pérez", "telefono": "2233445566", "email": "juan@example.com", "certificacion": "Crossfit Level 1", "activo": true },
+    { "idEntrenador": 3, "nombre": "Laura Díaz", "telefono": "3344556677", "email": "laura@example.com", "certificacion": "Yoga Alliance", "activo": true }
+  ],
+
+  "clases": [
+    { "idClase": 1, "idActividad": 1, "idEntrenador": 3, "fecha": "2025-10-10", "horaInicio": "09:00", "horaFin": "10:00", "cupo": 20 },
+    { "idClase": 2, "idActividad": 2, "idEntrenador": 2, "fecha": "2025-10-10", "horaInicio": "18:00", "horaFin": "19:00", "cupo": 15 },
+    { "idClase": 3, "idActividad": 3, "idEntrenador": 1, "fecha": "2025-10-11", "horaInicio": "17:00", "horaFin": "18:00", "cupo": 12 }
+  ],
+
+ 
+"miembros": [
+  { "idMiembro": 1, "nombre": "Carlos Gómez", "direccion": "Av. Siempre Viva 123", "telefono": "1144556677", "fechaNacimiento": "1990-05-20", "foto": "https://i.pravatar.cc/150?img=1", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 2, "nombre": "Lucía Fernández", "direccion": "Calle Luna 45", "telefono": "1133221100", "fechaNacimiento": "1988-09-14", "foto": "https://i.pravatar.cc/150?img=2", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 3, "nombre": "Matías Rojas", "direccion": "Pasaje Los Olmos 999", "telefono": "1122113344", "fechaNacimiento": "1995-03-10", "foto": "https://i.pravatar.cc/150?img=3", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 4, "nombre": "Sofía Morales", "direccion": "Calle Los Álamos 321", "telefono": "1178654321", "fechaNacimiento": "1992-06-15", "foto": "https://i.pravatar.cc/150?img=4", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 5, "nombre": "Diego Navarro", "direccion": "Av. Mitre 450", "telefono": "1122338899", "fechaNacimiento": "1987-01-12", "foto": "https://i.pravatar.cc/150?img=5", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 6, "nombre": "Paula Torres", "direccion": "Calle Rivadavia 77", "telefono": "1188997766", "fechaNacimiento": "1996-12-09", "foto": "https://i.pravatar.cc/150?img=6", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 7, "nombre": "Federico Benítez", "direccion": "Av. Callao 2020", "telefono": "1166332288", "fechaNacimiento": "1991-03-17", "foto": "https://i.pravatar.cc/150?img=7", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 8, "nombre": "Mariana Correa", "direccion": "Calle Tucumán 580", "telefono": "1155443322", "fechaNacimiento": "1998-10-25", "foto": "https://i.pravatar.cc/150?img=8", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 9, "nombre": "Leandro Varela", "direccion": "Av. Santa Fe 1540", "telefono": "1133112244", "fechaNacimiento": "1985-02-02", "foto": "https://i.pravatar.cc/150?img=9", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 10, "nombre": "Camila Duarte", "direccion": "Calle Rosales 340", "telefono": "1177445566", "fechaNacimiento": "1993-09-30", "foto": "https://i.pravatar.cc/150?img=10", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 11, "nombre": "Nicolás Herrera", "direccion": "Av. Corrientes 890", "telefono": "1122884455", "fechaNacimiento": "1989-07-21", "foto": "https://i.pravatar.cc/150?img=11", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 12, "nombre": "Romina Aguirre", "direccion": "Calle Suipacha 550", "telefono": "1155332211", "fechaNacimiento": "1997-11-05", "foto": "https://i.pravatar.cc/150?img=12", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 13, "nombre": "Gonzalo Silva", "direccion": "Av. Libertad 3030", "telefono": "1188002233", "fechaNacimiento": "1990-01-28", "foto": "https://i.pravatar.cc/150?img=13", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 14, "nombre": "Carolina Méndez", "direccion": "Calle Anchorena 22", "telefono": "1133445566", "fechaNacimiento": "1986-04-14", "foto": "https://i.pravatar.cc/150?img=14", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 15, "nombre": "Ezequiel Paredes", "direccion": "Pasaje Belgrano 10", "telefono": "1144229988", "fechaNacimiento": "1994-02-19", "foto": "https://i.pravatar.cc/150?img=15", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 16, "nombre": "Micaela López", "direccion": "Av. San Martín 900", "telefono": "1155778899", "fechaNacimiento": "1992-08-08", "foto": "https://i.pravatar.cc/150?img=16", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 17, "nombre": "Agustín Cabrera", "direccion": "Calle Lavalle 1100", "telefono": "1133667788", "fechaNacimiento": "1995-05-23", "foto": "https://i.pravatar.cc/150?img=17", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 18, "nombre": "Valentina Ortiz", "direccion": "Av. Congreso 120", "telefono": "1166442299", "fechaNacimiento": "1987-03-12", "foto": "https://i.pravatar.cc/150?img=18", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 19, "nombre": "Santiago Luna", "direccion": "Calle Las Heras 870", "telefono": "1122553366", "fechaNacimiento": "1991-09-29", "foto": "https://i.pravatar.cc/150?img=19", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 20, "nombre": "Julieta Ramos", "direccion": "Av. Moreno 1555", "telefono": "1177996655", "fechaNacimiento": "1996-06-06", "foto": "https://i.pravatar.cc/150?img=20", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 21, "nombre": "Tomás Iglesias", "direccion": "Calle French 444", "telefono": "1188223344", "fechaNacimiento": "1990-11-11", "foto": "https://i.pravatar.cc/150?img=21", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 22, "nombre": "Daniela Paz", "direccion": "Av. Córdoba 700", "telefono": "1144778899", "fechaNacimiento": "1994-04-02", "foto": "https://i.pravatar.cc/150?img=22", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 23, "nombre": "Franco Molina", "direccion": "Calle Belgrano 303", "telefono": "1133557799", "fechaNacimiento": "1989-02-28", "foto": "https://i.pravatar.cc/150?img=23", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 24, "nombre": "Florencia Castro", "direccion": "Pasaje Colón 14", "telefono": "1155991122", "fechaNacimiento": "1998-01-01", "foto": "https://i.pravatar.cc/150?img=24", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 25, "nombre": "Iván Medina", "direccion": "Av. Perón 840", "telefono": "1166335577", "fechaNacimiento": "1985-05-15", "foto": "https://i.pravatar.cc/150?img=25", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 26, "nombre": "Rocío Cabrales", "direccion": "Calle Güemes 45", "telefono": "1177448899", "fechaNacimiento": "1997-10-20", "foto": "https://i.pravatar.cc/150?img=26", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 27, "nombre": "Facundo Acosta", "direccion": "Av. Callao 200", "telefono": "1144557788", "fechaNacimiento": "1993-12-13", "foto": "https://i.pravatar.cc/150?img=27", "idTipoMiembro": 3, "idEntrenador": 3 },
+  { "idMiembro": 28, "nombre": "Noelia Vargas", "direccion": "Calle Pueyrredón 500", "telefono": "1155772211", "fechaNacimiento": "1986-07-30", "foto": "https://i.pravatar.cc/150?img=28", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 29, "nombre": "Martín Bravo", "direccion": "Av. San Juan 910", "telefono": "1133226655", "fechaNacimiento": "1995-02-08", "foto": "https://i.pravatar.cc/150?img=29", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 30, "nombre": "Brenda Godoy", "direccion": "Calle Reconquista 120", "telefono": "1188993344", "fechaNacimiento": "1991-08-26", "foto": "https://i.pravatar.cc/150?img=30", "idTipoMiembro": 3, "idEntrenador": 3 }
+],
+
+  "tiposDeMiembro": [
+    { "idTipoMiembro": 1, "descripcion": "Estándar", "porcentajeDescuento": 0 },
+    { "idTipoMiembro": 2, "descripcion": "Premium", "porcentajeDescuento": 10 },
+    { "idTipoMiembro": 3, "descripcion": "VIP", "porcentajeDescuento": 20 }
+  ],
+
+  "membresias": [
+    { "idMembresia": 1, "idTipoMembresia": 1, "duracionDias": 30, "costo_base": 10000 },
+    { "idMembresia": 2, "idTipoMembresia": 2, "duracionDias": 90, "costo_base": 25000 },
+    { "idMembresia": 3, "idTipoMembresia": 3, "duracionDias": 180, "costo_base": 45000 }
+  ],
+
+  "tiposDeMembresia": [
+    { "idTipoMembresia": 1, "descripcion": "Mensual" },
+    { "idTipoMembresia": 2, "descripcion": "Trimestral" },
+    { "idTipoMembresia": 3, "descripcion": "Semestral" }
+  ],
+
+  "membresiasXMiembro": [
+    { "id": 1, "idMiembro": 1, "idMembresia": 1, "fechaInicio": "2025-09-10", "fechaFin": "2025-10-10", "idEstadoMembresia": 1, "idPago": 1 },
+    { "id": 2, "idMiembro": 2, "idMembresia": 2, "fechaInicio": "2025-07-01", "fechaFin": "2025-09-30", "idEstadoMembresia": 2, "idPago": 2 },
+    { "id": 3, "idMiembro": 3, "idMembresia": 3, "fechaInicio": "2025-08-01", "fechaFin": "2026-02-01", "idEstadoMembresia": 1, "idPago": 3 }
+  ],
+
+  "estadosMembresia": [
+    { "idEstadoMembresia": 1, "descripcion": "Activa" },
+    { "idEstadoMembresia": 2, "descripcion": "Expirada" },
+    { "idEstadoMembresia": 3, "descripcion": "Pendiente de Pago" }
+  ],
+
+  "pagos": [
+    { "idPago": 1, "monto": 10000, "fechaPago": "2025-09-10", "metodoPago": "Tarjeta", "descuentoAplicado": 0 },
+    { "idPago": 2, "monto": 22500, "fechaPago": "2025-07-01", "metodoPago": "Efectivo", "descuentoAplicado": 2500 },
+    { "idPago": 3, "monto": 36000, "fechaPago": "2025-08-01", "metodoPago": "Transferencia", "descuentoAplicado": 9000 }
+  ],
+
+  "miembrosXClase": [
+    { "id": 1, "idMiembro": 1, "idClase": 1, "fechaInscripcion": "2025-10-01" },
+    { "id": 2, "idMiembro": 2, "idClase": 2, "fechaInscripcion": "2025-10-02" },
+    { "id": 3, "idMiembro": 3, "idClase": 3, "fechaInscripcion": "2025-10-03" }
+  ],
+
+  "asistencias": [
+    { "idAsistencia": 1, "idMiembroXClase": 1, "idMembresiaXMiembro": 1, "fecha": "2025-10-10", "idTipoAsistencia": 1 },
+    { "idAsistencia": 2, "idMiembroXClase": 2, "idMembresiaXMiembro": 2, "fecha": "2025-10-10", "idTipoAsistencia": 2 },
+    { "idAsistencia": 3, "idMiembroXClase": 3, "idMembresiaXMiembro": 3, "fecha": "2025-10-11", "idTipoAsistencia": 1 }
+  ],
+
+  "tiposAsistencia": [
+    { "idTipoAsistencia": 1, "descripcion": "Presente" },
+    { "idTipoAsistencia": 2, "descripcion": "Ausente" },
+    { "idTipoAsistencia": 3, "descripcion": "Justificada" }
+  ]
+}
