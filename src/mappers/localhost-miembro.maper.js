@@ -1,6 +1,6 @@
 import { Miembro } from "../models/Miembro";
 
-export const localhostUserToModel = (localhostUser, tiposDeMiembro, entrenadores) => {
+export const localhostUserToModel = (localhostUser) => {
     const { idMiembro, nombre,dni=21231223, direccion, telefono, fechaNacimiento, foto,tipoMiembro,entrenador } = localhostUser;
 
 

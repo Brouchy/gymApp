@@ -10,7 +10,7 @@ export const cargarMiembrosPorPagina = async (pagina = 1) => {
    const tiposDeMiembro= await resTipos.json();
    const  entrenadores= await resEntrenadores.json();
 
-     // 🔧 Armamos cada miembro con sus objetos completos de tipo y entrenador
+     //  Armamos cada miembro con sus objetos completos de tipo y entrenador
   const miembros = miembrosData.data.map(miembro => {
     const tipoMiembro = tiposDeMiembro.find(tipo => tipo.idTipoMiembro === miembro.idTipoMiembro);
     const entrenador = entrenadores.find(entrenador => entrenador.idEntrenador === miembro.idEntrenador);

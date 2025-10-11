@@ -1,12 +1,16 @@
-import estado from "./src/store/estado";
-
+import { Footer } from "./src/components/footer/Footer";
+import { Header } from "./src/components/header/Header";
+import { Main } from "./src/components/main/Main";
+import { Router } from "./src/router/Router";
 
 
 export const App = async (divRoot) => {
-    divRoot.innerHTML = `<h1>Hola mundo</h1>`;
+    divRoot.append(Header());
+    divRoot.append(Main());
 
-    // Esperamos a que se cargue la página
-    await estado.siguientePagina('miembros');
-    console.log(estado.obtenerMiembros());
+    Router();
+    window.addEventListener('hashchange',Router);
+
+    divRoot.append(Footer());
 
 }
