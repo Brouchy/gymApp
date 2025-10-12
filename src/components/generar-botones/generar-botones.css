@@ -1,0 +1,20 @@
+/* Botones */
+.botones-paginacion button {
+    padding: 8px 16px;
+    background-color: #ff7f00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.botones-paginacion button:hover {
+    background-color: #e67300;
+}
+
+.botones-paginacion button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}

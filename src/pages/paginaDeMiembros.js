@@ -1,10 +1,26 @@
+import { generarBotones } from "../components/generar-botones/generar-botones";
+import { generarTabla } from "../components/generar-tabla-miembros/generar-tabla-miembros";
+import estado from "../store/estado";
+import './paginaDeMiembros.css'
 
 
-export const PaginaDeMiembros=()=>{
-    const div=document.createElement('div');
-    div.innerHTML=`
-        <h2>Hola desde pagina de miembros</h2>
-    `
+export const PaginaDeMiembros = async () => {
+  const divMiembros = document.createElement('div');
+  divMiembros.className = "pagina-miembros";
 
-    return div;
-}
+  const tablaDiv = document.createElement('div');
+  tablaDiv.className = "tabla-contenedor";
+
+  const botonesDiv = document.createElement('div');
+  botonesDiv.className = "botones-paginacion";
+
+  if (estado.obtenerMiembros().length === 0) {
+    await estado.siguientePagina('miembros');
+  }
+
+  generarTabla(tablaDiv);
+  generarBotones(botonesDiv, tablaDiv); // pasar tablaDiv para actualizar la tabla
+
+  divMiembros.append(tablaDiv,botonesDiv);
+  return divMiembros;
+};

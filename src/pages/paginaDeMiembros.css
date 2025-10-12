@@ -1,0 +1,26 @@
+/* Contenedor principal de la tabla */
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 10px;
+}
+
+/* Contenedor de botones de paginación */
+.botones-paginacion {
+    display: flex;
+    justify-content: center; /* Botón anterior a la izquierda, siguiente a la derecha */
+    align-items: center;
+    width: 100%;
+    padding: 5px 10px;
+    box-sizing: border-box;
+    gap: 10px; /* espacio reducido entre botones y número */
+}
+
+/* Número de página centrado */
+#current-page {
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    flex: 0 0 auto; /* que ocupe solo el espacio necesario */
+    color: #333;
+}

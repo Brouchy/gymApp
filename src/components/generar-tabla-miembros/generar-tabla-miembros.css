@@ -1,0 +1,131 @@
+/* === Base de la tabla === */
+.tabla-miembros {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+.tabla-miembros th, .tabla-miembros td {
+  border: 1px solid #eee;
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.tabla-miembros th {
+  background-color: #ff7f00;
+  color: white;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.img-miembro {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+}
+
+/* === BOTONES / ENLACES === */
+.btn-accion {
+  display: inline-block;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 5px;
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  margin: 0 3px;
+  transition: all 0.2s ease;
+}
+
+.btn-accion.editar {
+  background-color: #007bff;
+}
+
+.btn-accion.eliminar {
+  background-color: #dc3545;
+}
+
+.btn-accion.editar:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.btn-accion.eliminar:hover {
+  background-color: #b02a37;
+  transform: scale(1.05);
+}
+
+/* === Responsive “Compact Cards 2-column” === */
+@media (max-width: 768px) {
+  .tabla-miembros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* 2 por fila aprox */
+    gap: 10px;
+    border: none;
+    box-shadow: none;
+  }
+
+  .tabla-miembros thead {
+    display: none;
+  }
+
+  .tabla-miembros tbody {
+    display: contents;
+  }
+
+  .tabla-miembros tr {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    border-left: 4px solid #ff7f00;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .tabla-miembros tr:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  }
+
+  .tabla-miembros td {
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    padding: 3px 0;
+    font-size: 12px;
+  }
+
+  .tabla-miembros td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #ff7f00;
+    text-transform: uppercase;
+    font-size: 11px;
+    margin-right: 6px;
+  }
+
+  .tabla-miembros td:last-child {
+    justify-content: center;
+    padding-top: 6px;
+  }
+
+  .btn-accion {
+    font-size: 11px;
+    padding: 4px 9px;
+    border-radius: 6px;
+    font-weight: 500;
+  }
+
+  .img-miembro {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}

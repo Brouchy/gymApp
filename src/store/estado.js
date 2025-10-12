@@ -1,60 +1,62 @@
 import { cargarMiembrosPorPagina } from "../use-cases/miembros/cargar-miembros-por-pagina";
 
-
-//secor donde se mantiene la informacion para usar en la app
-
-const estado={
-    miembros:{
-        paginaActual:0,
-        items:[]
+const estado = {
+    miembros: {
+        paginaActual: 0,
+        items: []
     },
-    entrenadores:{
-        paginaActual:0,
-        items:[]
+    entrenadores: {
+        paginaActual: 0,
+        items: []
     }
-}
+};
 
-//Metodos para la paginacion
+// ==========================
+// Paginación miembros
+// ==========================
+const siguientePagina = async (tipo) => {
+    const elemento = estado[tipo];
+    let nuevaPagina = elemento.paginaActual + 1;
 
-const siguientePagina=async(tipo)=>{
-     const elemento= estado[tipo];
-     let result;
-     switch(tipo){
+    let result ;
+    switch (tipo) {
         case 'miembros':
-            result=await cargarMiembrosPorPagina(elemento.paginaActual+1);
-        break;
+            result = await cargarMiembrosPorPagina(nuevaPagina);
+            break;
         case 'entrenadores':
-             result=await entrenadoresPorPagina(elemento.paginaActual+1);
-        break;
+            // Aquí deberías tener tu función equivalente a cargar entrenadores
+            break;
         default:
             console.warn(`Tipo desconocido: ${tipo}`);
-        return;
+            return;
+    }
+    if (!result || result.length === 0) return; // Si no hay resultados, no avanzamos
 
-     }
-     if(result.length===0) return;
-     elemento.items=result;
-     elemento.paginaActual+=1;
-}
+    elemento.items = result;
+    elemento.paginaActual = nuevaPagina;
+};
 
+const anteriorPagina = async (tipo) => {
+    const elemento = estado[tipo];
+    let nuevaPagina = elemento.paginaActual - 1;
+    if (nuevaPagina < 1) return; // Evita páginas < 1
 
-const anteriosPagina=async(tipo)=>{
-    const elemento= estado[tipo];
-     let result;
-     switch(tipo){
+    let result = [];
+    switch (tipo) {
         case 'miembros':
-            result=await miembrosPorPagina(elemento.paginaActual-1);
-        break;
+            result = await cargarMiembrosPorPagina(nuevaPagina);
+            break;
         case 'entrenadores':
-             result=await entrenadoresPorPagina(elemento.paginaActual-1);
-        break;
+            // Aquí tu función de entrenadores
+            break;
         default:
             console.warn(`Tipo desconocido: ${tipo}`);
-        return;
+            return;
+    }
 
-     }
-     elemento.items=result;
-     elemento.paginaActual-=1;
-}
+    elemento.items = result;
+    elemento.paginaActual = nuevaPagina;
+};
 
 
 const actualizarFila = async()=>{
@@ -70,9 +72,9 @@ const reacargarPagina=async()=>{
 
 export default {
     siguientePagina,
-    anteriosPagina,
+    anteriorPagina,
     actualizarFila,
     reacargarPagina,
     obtenerMiembros:()=>[...estado.miembros.items],
-    obtenerpaginaActual:()=> estado.miembros.paginaActual
+    obtenerpaginaActualMiembros:()=> estado.miembros.paginaActual
 }

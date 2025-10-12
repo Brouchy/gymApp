@@ -10,6 +10,17 @@ export const cargarMiembrosPorPagina = async (pagina = 1) => {
    const tiposDeMiembro= await resTipos.json();
    const  entrenadores= await resEntrenadores.json();
 
+
+     // Si el backend no devuelve nada o la página pedida es mayor a la última, devolvemos array vacío
+  if (!miembrosData?.data || pagina > miembrosData.pages) {
+    return [];
+  }
+
+  // También controlamos si la API devuelve la misma página aunque le pidamos otra
+  if (miembrosData.pages && pagina > miembrosData.pages) {
+    return [];
+  }
+
      //  Armamos cada miembro con sus objetos completos de tipo y entrenador
   const miembros = miembrosData.data.map(miembro => {
     const tipoMiembro = tiposDeMiembro.find(tipo => tipo.idTipoMiembro === miembro.idTipoMiembro);

@@ -48,6 +48,9 @@
   { "idMiembro": 27, "nombre": "Facundo Acosta", "direccion": "Av. Callao 200", "telefono": "1144557788", "fechaNacimiento": "1993-12-13", "foto": "https://i.pravatar.cc/150?img=27", "idTipoMiembro": 3, "idEntrenador": 3 },
   { "idMiembro": 28, "nombre": "Noelia Vargas", "direccion": "Calle Pueyrredón 500", "telefono": "1155772211", "fechaNacimiento": "1986-07-30", "foto": "https://i.pravatar.cc/150?img=28", "idTipoMiembro": 1, "idEntrenador": 1 },
   { "idMiembro": 29, "nombre": "Martín Bravo", "direccion": "Av. San Juan 910", "telefono": "1133226655", "fechaNacimiento": "1995-02-08", "foto": "https://i.pravatar.cc/150?img=29", "idTipoMiembro": 2, "idEntrenador": 2 },
+  { "idMiembro": 30, "nombre": "Brenda Godoy", "direccion": "Calle Reconquista 120", "telefono": "1188993344", "fechaNacimiento": "1991-08-26", "foto": "https://i.pravatar.cc/150?img=30", "idTipoMiembro": 3, "idEntrenador": 3 },
+   { "idMiembro": 28, "nombre": "Noelia Vargas", "direccion": "Calle Pueyrredón 500", "telefono": "1155772211", "fechaNacimiento": "1986-07-30", "foto": "https://i.pravatar.cc/150?img=28", "idTipoMiembro": 1, "idEntrenador": 1 },
+  { "idMiembro": 29, "nombre": "Martín Bravo", "direccion": "Av. San Juan 910", "telefono": "1133226655", "fechaNacimiento": "1995-02-08", "foto": "https://i.pravatar.cc/150?img=29", "idTipoMiembro": 2, "idEntrenador": 2 },
   { "idMiembro": 30, "nombre": "Brenda Godoy", "direccion": "Calle Reconquista 120", "telefono": "1188993344", "fechaNacimiento": "1991-08-26", "foto": "https://i.pravatar.cc/150?img=30", "idTipoMiembro": 3, "idEntrenador": 3 }
 ],
 

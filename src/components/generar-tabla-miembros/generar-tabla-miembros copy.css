@@ -1,0 +1,103 @@
+
+.tabla-miembros {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.tabla-miembros th, .tabla-miembros td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabla-miembros th {
+    background-color: #ff7f00;
+    color: white;
+}
+
+.img-miembro {
+    border-radius: 5px;
+}
+
+.paginacion {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-paginacion {
+    padding: 5px 15px;
+    background-color: #ff7f00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-paginacion:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* ====== RESPONSIVE ====== */
+.tabla-contenedor {
+  width: 100%;
+  overflow-x: auto; /* permite scroll horizontal */
+}
+
+.tabla-miembros {
+  width: 100%;
+  min-width: 600px; /* evita que se rompa el diseño en móviles */
+}
+
+/* ====== ESTILOS RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .tabla-miembros, 
+  .tabla-miembros thead, 
+  .tabla-miembros tbody, 
+  .tabla-miembros th, 
+  .tabla-miembros td, 
+  .tabla-miembros tr {
+    display: block;
+  }
+
+  .tabla-miembros thead tr {
+    display: none; /* Oculta los encabezados */
+  }
+
+  .tabla-miembros tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .tabla-miembros td {
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    text-align: right;
+  }
+
+  .tabla-miembros td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #555;
+    text-align: left;
+  }
+
+  .tabla-miembros img.img-miembro {
+    width: 60px;
+    height: auto;
+  }
+}
