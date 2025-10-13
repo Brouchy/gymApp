@@ -1,0 +1,32 @@
+.boton-agregar-miembro {
+    /* lo importante es el fixed despues si se quiere cambiarde sieño todo lode abajo de right20px es posible*/
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(45deg, #ff7f00, #ff9f3f);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+    z-index: 1000;
+}
+
+.boton-agregar-miembro:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.boton-agregar-miembro:active {
+    transform: translateY(0);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}

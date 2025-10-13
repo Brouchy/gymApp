@@ -17,7 +17,7 @@ export const Router = async () => {
     case '#miembros':
       pageElement = await PaginaDeMiembros ();
       break;
-    case '#about':
+    case '#entrenadores':
       pageElement = await AboutPage();
       break;
     default:

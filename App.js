@@ -11,6 +11,6 @@ export const App = async (divRoot) => {
     Router();
     window.addEventListener('hashchange',Router);
 
-    divRoot.append(Footer());
+    // divRoot.append(Footer());
 
 }

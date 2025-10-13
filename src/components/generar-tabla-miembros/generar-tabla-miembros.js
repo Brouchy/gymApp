@@ -12,12 +12,13 @@ export const generarTabla = (element) => {
     const tablaHeaders = document.createElement('thead');
     tablaHeaders.innerHTML = `
         <tr>
-            <th>#ID</th>
             <th>Nombre</th>
+            <th>Apellido</th>
             <th>Direccion</th>
             <th>DNI</th>
             <th>Telefono</th>
             <th>Fecha de nacimiento</th>
+            <th>email</th>
             <th>Entrenador</th>
             <th>Tipo</th>
             <th>Foto</th>
@@ -30,12 +31,13 @@ export const generarTabla = (element) => {
     miembros.forEach((miembro) => {
         tablaBody.innerHTML += `
         <tr>
-             <td data-label="#ID">${miembro.idMiembro}</td>
              <td data-label="Nombre">${miembro.nombre}</td>
+             <td data-label="Apellido">${miembro.apellido}</td>
              <td data-label="Dirección">${miembro.direccion}</td>
              <td data-label="DNI">${miembro.dni || ''}</td>
              <td data-label="Telefono">${miembro.telefono}</td>
              <td data-label="Fecha de nacimiento">${miembro.fechaNacimiento}</td>
+              <td data-label="Email">${miembro.email}</td>
              <td data-label="Entrenador">${miembro.entrenador?.nombre || ''}</td>
              <td data-label="Tipo">${miembro.tipoMiembro?.descripcion || ''}</td>
              <td data-label="Foto"><img src="${miembro.foto}" class="img-miembro" width="50"></td>
