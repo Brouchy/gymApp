@@ -1,80 +1,62 @@
-import { cargarMiembrosPorPagina } from "../use-cases/miembros/cargar-miembros-por-pagina";
+import { cargarEntrenadores } from "../use-cases/entrenadores/cargar-entrenadores";
+import { cargarMiembros } from "../use-cases/miembros/cargar-miembros-por-pagina";
+import { cargarTipoDeMiembro } from "../use-cases/miembros/cargar-tipos-de-miembro";
+
+cargarTipoDeMiembro
 
 const estado = {
     miembros: {
         paginaActual: 0,
+        todos: [],
         items: []
     },
-    entrenadores: {
+        entrenadores: {
         paginaActual: 0,
+        todos: [],
+        items: []
+    },
+       tiposDeMiembro: {
+        paginaActual: 0,
+        todos: [],
         items: []
     }
 };
 
-// ==========================
-// Paginación miembros
-// ==========================
-const siguientePagina = async (tipo) => {
-    const elemento = estado[tipo];
-    let nuevaPagina = elemento.paginaActual + 1;
+const initMiembros = async () => {
+    const todos = await cargarMiembros();
+    estado.miembros.todos = todos.filter(miembro => !miembro.eliminado);
+    actualizarPagina(1);
+    estado.entrenadores.todos=await cargarEntrenadores();
+    estado.tiposDeMiembro.todos=await cargarTipoDeMiembro();
 
-    let result ;
-    switch (tipo) {
-        case 'miembros':
-            result = await cargarMiembrosPorPagina(nuevaPagina);
-            break;
-        case 'entrenadores':
-            // Aquí deberías tener tu función equivalente a cargar entrenadores
-            break;
-        default:
-            console.warn(`Tipo desconocido: ${tipo}`);
-            return;
-    }
-    if (!result || result.length === 0) return; // Si no hay resultados, no avanzamos
-
-    elemento.items = result;
-    elemento.paginaActual = nuevaPagina;
 };
 
-const anteriorPagina = async (tipo) => {
-    const elemento = estado[tipo];
-    let nuevaPagina = elemento.paginaActual - 1;
-    if (nuevaPagina < 1) return; // Evita páginas < 1
-
-    let result = [];
-    switch (tipo) {
-        case 'miembros':
-            result = await cargarMiembrosPorPagina(nuevaPagina);
-            break;
-        case 'entrenadores':
-            // Aquí tu función de entrenadores
-            break;
-        default:
-            console.warn(`Tipo desconocido: ${tipo}`);
-            return;
-    }
-
-    elemento.items = result;
-    elemento.paginaActual = nuevaPagina;
+const actualizarPagina = (pagina) => {
+    const itemsPorPagina = 10;
+    const start = (pagina - 1) * itemsPorPagina;
+    const end = start + itemsPorPagina;
+    estado.miembros.items = estado.miembros.todos.slice(start, end);
+    estado.miembros.paginaActual = pagina;
 };
 
+const siguientePagina = () => {
+    const ultimaPagina = Math.ceil(estado.miembros.todos.length / 10);
+    if (estado.miembros.paginaActual >= ultimaPagina) return;
+    actualizarPagina(estado.miembros.paginaActual + 1);
+};
 
-const actualizarFila = async()=>{
-    throw new Error("Función no implementada");
-}
-
-
-const reacargarPagina=async()=>{
-    throw new Error("Función no implementada");
-
-}
-
+const anteriorPagina = () => {
+    if (estado.miembros.paginaActual <= 1) return;
+    actualizarPagina(estado.miembros.paginaActual - 1);
+};
 
 export default {
+    initMiembros,
     siguientePagina,
     anteriorPagina,
-    actualizarFila,
-    reacargarPagina,
-    obtenerMiembros:()=>[...estado.miembros.items],
-    obtenerpaginaActualMiembros:()=> estado.miembros.paginaActual
-}
+    obtenerMiembros: () => [...estado.miembros.items],
+    obtenerpaginaActualMiembros: () => estado.miembros.paginaActual,
+    miembros: estado.miembros, // para generarBotones
+    entrenadores:()=>[...estado.entrenadores.todos],
+    tiposDeMiembro:()=>[...estado.tiposDeMiembro.todos]
+};

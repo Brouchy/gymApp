@@ -1,19 +1,35 @@
 import { Miembro } from "../models/Miembro";
 
-export const localhostUserToModel = (localhostUser) => {
-    const { idMiembro, nombre,dni=21231223, direccion, telefono, fechaNacimiento, foto,tipoMiembro,entrenador } = localhostUser;
+export const modeloDeMiembro = (localhostUser) => {
+    const {
+        tipoDeMiembroId,
+        nombre,
+        direccion,
+        telefono,
+        fechaNacimiento,
+        foto,
+        tipoDeMiembro,
+        entrenador,
+        entrenadorId,
+        email,
+        eliminado
+
+     } = localhostUser;
 
 
 
     return new Miembro({
-        id: idMiembro,
+       tipoDeMiembroId,
+        entrenadorId,
         nombre,
         direccion,
-        dni,
         telefono,
         fechaNacimiento,
         foto,
-        tipoMiembro,
+        tipoDeMiembro,
         entrenador,
+        entrenadorId,
+        email,
+        eliminado
     });
 };

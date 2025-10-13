@@ -21,6 +21,7 @@ export const generarModal=(element)=>{
 
     form.addEventListener('submit',(event)=>{
         event.preventDefault();
+        console.log("formulario enviado");
     })
     form.addEventListener('remove',()=>{
         ocultarModal();

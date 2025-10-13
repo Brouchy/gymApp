@@ -7,6 +7,9 @@ import './paginaDeMiembros.css'
 
 
 export const PaginaDeMiembros = async () => {
+
+
+
   const divMiembros = document.createElement('div');
   divMiembros.className = "pagina-miembros";
 
@@ -17,9 +20,8 @@ export const PaginaDeMiembros = async () => {
   botonesDiv.className = "botones-paginacion";
 
   if (estado.obtenerMiembros().length === 0) {
-    await estado.siguientePagina('miembros');
+     await estado.initMiembros('miembros');
   }
-
   generarTabla(tablaDiv);
   generarBotones(botonesDiv, tablaDiv); // pasar tablaDiv para actualizar la tabla
   divMiembros.append(tablaDiv,botonesDiv);

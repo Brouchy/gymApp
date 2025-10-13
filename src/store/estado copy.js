@@ -1,4 +1,4 @@
-import { cargarMiembrosPorPagina } from "../use-cases/miembros/cargar-miembros-por-pagina";
+import { cargarMiembros } from "../use-cases/miembros/cargar-miembros-por-pagina";
 
 const estado = {
     miembros: {
@@ -21,7 +21,7 @@ const siguientePagina = async (tipo) => {
     let result ;
     switch (tipo) {
         case 'miembros':
-            result = await cargarMiembrosPorPagina(nuevaPagina);
+            result = await cargarMiembros(nuevaPagina);
             break;
         case 'entrenadores':
             // Aquí deberías tener tu función equivalente a cargar entrenadores
@@ -44,7 +44,7 @@ const anteriorPagina = async (tipo) => {
     let result = [];
     switch (tipo) {
         case 'miembros':
-            result = await cargarMiembrosPorPagina(nuevaPagina);
+            result = await cargarMiembros(nuevaPagina);
             break;
         case 'entrenadores':
             // Aquí tu función de entrenadores

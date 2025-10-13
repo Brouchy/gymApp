@@ -1,7 +1,6 @@
-.hide-modal{
-    display: none !important;
+.hide-modal {
+  display: none !important;
 }
-
 
 .modal-container {
   position: fixed;
@@ -13,102 +12,123 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 9999; /* asegúrate de que sea mayor que el z-index del header */
-  
-  /* 🚫 bloquea clics en el contenido detrás */
+  z-index: 9999;
   pointer-events: all;
 }
 
-
-.modal-dialog{
-    background-color: white;
-    border-radius: 5px;
-    padding: 10px;
-    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+.modal-dialog {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 25px 30px;
+  width: 600px;
+  max-width: 90%;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.3s ease;
 }
 
-/* form{
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-}
-input{
-    margin-bottom:10px;
-    padding: 5px;
+/* Animación suave al abrir */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-span,label{
-    color: black;
-} */
-
-
-/* Formularios */
+/* -------- FORM -------- */
 form {
-    background-color: #fff;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    width: 600px;
-    margin: 0 auto 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
 }
 
 /* Etiquetas */
 label {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
-    color: #555;
+  font-weight: bold;
+  color: #555;
 }
 
-/* Campos de entrada */
+/* Campos de texto, email, date y select */
 input[type="text"],
-input[type="email"]
- {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
+input[type="email"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 15px;
+  transition: border-color 0.2s ease;
 }
 
-/* Botones */
-button[type="submit"],
-button[type="reset"],
-input[type="button"] {
-    margin-top: 20px;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    background-color: #ff7f00; /* Naranja vibrante */
-    color: white;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+input:focus,
+select:focus {
+  border-color: #ff7f00;
+  outline: none;
 }
 
-button[type="submit"]:hover,
-button[type="reset"]:hover,
-input[type="button"]:hover {
-    background-color: #e66a00; /* Naranja más oscuro al pasar el mouse */
-}
-/* Ocultamos el input original */
-input[type="file"] {
-    display: none;
-}
-
-/* Creamos un botón personalizado */
+/* Botón para cargar foto */
 .label-file {
-    display: inline-block;
-    background-color: #ff7f00; /* Naranja vibrante */
-    color: white;
-    padding: 10px 20px;
-    border-radius: 5px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+  display: inline-block;
+  background-color: #ff7f00;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease;
 }
 
 .label-file:hover {
-    background-color: #e66a00; /* Naranja más oscuro al pasar el mouse */
+  background-color: #e66a00;
+}
+
+/* Ocultamos el input de archivo original */
+input[type="file"] {
+  display: none;
+}
+
+/* -------- BOTONES -------- */
+.botones-form,
+button[type="submit"],
+button[type="reset"],
+input[type="button"] {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff7f00;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.botones-form:hover,
+button[type="submit"]:hover,
+button[type="reset"]:hover,
+input[type="button"]:hover {
+  background-color: #e66a00;
+}
+
+/* -------- RESPONSIVO -------- */
+@media (max-width: 480px) {
+  .modal-dialog {
+    width: 90%;
+    padding: 20px;
+  }
+
+  form {
+    gap: 10px;
+  }
+
+  .label-file, 
+  button {
+    width: 100%;
+  }
 }

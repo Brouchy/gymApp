@@ -15,7 +15,6 @@ export const generarTabla = (element) => {
             <th>Nombre</th>
             <th>Apellido</th>
             <th>Direccion</th>
-            <th>DNI</th>
             <th>Telefono</th>
             <th>Fecha de nacimiento</th>
             <th>email</th>
@@ -28,18 +27,18 @@ export const generarTabla = (element) => {
 
     const tablaBody = document.createElement('tbody');
 
+    //TODO: fijate el tipo de mimebro
     miembros.forEach((miembro) => {
         tablaBody.innerHTML += `
         <tr>
              <td data-label="Nombre">${miembro.nombre}</td>
              <td data-label="Apellido">${miembro.apellido}</td>
              <td data-label="Dirección">${miembro.direccion}</td>
-             <td data-label="DNI">${miembro.dni || ''}</td>
              <td data-label="Telefono">${miembro.telefono}</td>
              <td data-label="Fecha de nacimiento">${miembro.fechaNacimiento}</td>
               <td data-label="Email">${miembro.email}</td>
              <td data-label="Entrenador">${miembro.entrenador?.nombre || ''}</td>
-             <td data-label="Tipo">${miembro.tipoMiembro?.descripcion || ''}</td>
+             <td data-label="Tipo">${miembro.tipoDeMiembro?.descripcion || ''}</td>
              <td data-label="Foto"><img src="${miembro.foto}" class="img-miembro" width="50"></td>
              <td data-label="Acciones">
                  <a href="#/" class="btn-accion editar" data-id="${miembro.idMiembro}">Editar</a>
