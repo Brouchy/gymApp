@@ -60,8 +60,33 @@ export const generarModal = (element) => {
 
     const formData = new FormData(form);
 
+      // Obtener los datos básicos
+  const nuevoMiembro = {
+    nombre: formData.get('nombre'),
+    direccion: formData.get('direccion'),
+    telefono: formData.get('telefono'),
+    fechaNacimiento: new Date(formData.get('fechaNacimiento')).toISOString(),
+    email: formData.get('email'),
+    foto: 'https://i.pravatar.cc/150?u=' + encodeURIComponent(formData.get('email')), // foto mock
+    eliminado: false,
+  };
+
+  // Obtener IDs seleccionados
+  const tipoId = Number(formData.get('tipoDeMiembro'));
+  const entrenadorId = formData.get('entrenador')
+    ? Number(formData.get('entrenador'))
+    : null;
+
+  // Buscar el tipo y entrenador desde el store
+  const tipoDeMiembro = estado.tiposDeMiembro().find(t => t.tipoDeMiembroId === tipoId);
+  const entrenador = estado.entrenadores().find(e => e.entrenadorId === entrenadorId);
+
+  // Agregar relaciones
+  nuevoMiembro.tipoDeMiembroId = tipoId;
+  nuevoMiembro.entrenadorId = entrenadorId;
+
     // (más adelante vas a convertir esto en objeto para hacer el POST)
-    console.log('Datos del formulario:', Object.fromEntries(formData.entries()));
+    console.log(nuevoMiembro);
 
     ocultarModal();
   });
