@@ -50,6 +50,10 @@ const anteriorPagina = () => {
     actualizarPagina(estado.miembros.paginaActual - 1);
 };
 
+const elementoActualizado=(Dataelement)=>{
+    throw Error ('no implmeneted');
+}
+
 export default {
     initMiembros,
     siguientePagina,
@@ -58,5 +62,6 @@ export default {
     obtenerpaginaActualMiembros: () => estado.miembros.paginaActual,
     miembros: estado.miembros, // para generarBotones
     entrenadores:()=>[...estado.entrenadores.todos],
+    elementoActualizado,
     tiposDeMiembro:()=>[...estado.tiposDeMiembro.todos]
 };

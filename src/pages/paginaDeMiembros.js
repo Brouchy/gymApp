@@ -3,6 +3,7 @@ import { generarBotones } from "../components/generar-botones/generar-botones";
 import { generarModal, mostrarModal } from "../components/generar-modal-miembro/generar-modal-mimbro";
 import { generarTabla } from "../components/generar-tabla-miembros/generar-tabla-miembros";
 import estado from "../store/estado";
+import { guardarMiembro } from "../use-cases/miembros/guardar-miembros";
 import './paginaDeMiembros.css'
 
 
@@ -25,7 +26,11 @@ export const PaginaDeMiembros = async () => {
   generarTabla(tablaDiv);
   generarBotones(botonesDiv, tablaDiv); // pasar tablaDiv para actualizar la tabla
   divMiembros.append(tablaDiv,botonesDiv);
-  generarModal(divMiembros);
+  generarModal(divMiembros,async(dataMimebro)=>{
+    const miembro= await guardarMiembro(dataMimebro);
+    estado.elementoActualizado(miembro);
+    generarTabla();
+  });
   botonAgregar(divMiembros,mostrarModal);
 
 

@@ -15,7 +15,7 @@ export const ocultarModal = () => {
   modal?.classList.add('hide-modal');
 };
 
-export const generarModal = (element) => {
+export const generarModal = (element,callback) => {
   modal = document.createElement('div');
   modal.innerHTML = modalHtml;
   modal.classList.add('modal-container', 'hide-modal');
@@ -32,13 +32,12 @@ export const generarModal = (element) => {
     selectTipo.innerHTML = '<option value="">Seleccionar tipo</option>';
 
     // Agregar entrenadores
-    estado.entrenadores().forEach(ent => {
+    estado.entrenadores().forEach(entrenador => {
       const option = document.createElement('option');
-      option.value = ent.entrenadorId; // 👈 asegurate de usar el nombre correcto
-      option.textContent = ent.nombre;
+      option.value = entrenador.entrenadorId; // 👈 asegurate de usar el nombre correcto
+      option.textContent = entrenador.nombre;
       selectEntrenador.appendChild(option);
     });
-
     // Agregar tipos de miembro
     estado.tiposDeMiembro().forEach(tipo => {
       const option = document.createElement('option');
@@ -55,43 +54,25 @@ export const generarModal = (element) => {
     if (event.target.classList.contains('modal-container')) ocultarModal();
   });
 
-  form.addEventListener('submit', (event) => {
+  form.addEventListener('submit', async(event) => {
     event.preventDefault();
+// tomar datos del formulario
+  const formData = new FormData(form);
 
-    const formData = new FormData(form);
+const miembroData = {
+  nombre: formData.get('nombre'),
+  direccion: formData.get('direccion'),
+  telefono: formData.get('telefono'),
+  fechaNacimiento: formData.get('fechaNacimiento'),
+  email: formData.get('email'),
+  tipoDeMiembroId: parseInt(formData.get('tipoDeMiembro')), 
+  entrenadorId: parseInt(formData.get('entrenador')), 
+  foto: '', // luego podés procesar la imagen si querés
+  eliminado: false
+};
+  // console.log(miembroData);
 
-      // Obtener los datos básicos
-  const nuevoMiembro = {
-    nombre: formData.get('nombre'),
-    direccion: formData.get('direccion'),
-    telefono: formData.get('telefono'),
-    fechaNacimiento: new Date(formData.get('fechaNacimiento')).toISOString(),
-    email: formData.get('email'),
-    foto: 'https://i.pravatar.cc/150?u=' + encodeURIComponent(formData.get('email')), // foto mock
-    eliminado: false,
-  };
-
-  // Obtener IDs seleccionados
-  const tipoId = Number(formData.get('tipoDeMiembro'));
-  const entrenadorId = formData.get('entrenador')
-    ? Number(formData.get('entrenador'))
-    : null;
-
-  // Buscar el tipo y entrenador desde el store
-  const tipoDeMiembro = estado.tiposDeMiembro().find(t => t.tipoDeMiembroId === tipoId);
-  const entrenador = estado.entrenadores().find(e => e.entrenadorId === entrenadorId);
-
-  // Agregar relaciones
-  nuevoMiembro.tipoDeMiembroId = tipoId;
-  nuevoMiembro.entrenadorId = entrenadorId;
-
-    // (más adelante vas a convertir esto en objeto para hacer el POST)
-    console.log(nuevoMiembro);
-
-    ocultarModal();
-  });
-
-  form.addEventListener('remove', () => {
+  await callback(miembroData);
     ocultarModal();
   });
 

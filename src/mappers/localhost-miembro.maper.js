@@ -2,6 +2,7 @@ import { Miembro } from "../models/Miembro";
 
 export const modeloDeMiembro = (localhostUser) => {
     const {
+        id=null,
         tipoDeMiembroId,
         nombre,
         direccion,
@@ -19,6 +20,7 @@ export const modeloDeMiembro = (localhostUser) => {
 
 
     return new Miembro({
+        miembroId:id,
        tipoDeMiembroId,
         entrenadorId,
         nombre,

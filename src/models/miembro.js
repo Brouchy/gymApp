@@ -1,5 +1,6 @@
 export class Miembro {
     constructor({
+        miembroId=null,
         tipoDeMiembroId = null,
         entrenadorId = null,
         nombre = '',
@@ -12,6 +13,7 @@ export class Miembro {
         email = '',
         eliminado = false
     }) {
+        this.miembroId=miembroId,
         this.tipoDeMiembroId = tipoDeMiembroId;  // id del tipo de miembro
         this.entrenadorId = entrenadorId;        // id del entrenador
         this.nombre = nombre;

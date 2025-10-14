@@ -1,0 +1,444 @@
+{ 
+  
+
+  "TiposDeMiembro": [
+    { "tipoDeMiembroId": 1, "descripcion": "Regular", "porcentajeDescuento": 0 },
+    { "tipoDeMiembroId": 2, "descripcion": "Premium", "porcentajeDescuento": 10 }
+  ],
+  "Entrenadores": [
+    { "entrenadorId": 1, "nombre": "Lucía Torres", "telefono": "1144778899", "email": "lucia@example.com", "certificacion": "CrossFit Level 1", "activo": true },
+    { "entrenadorId": 2, "nombre": "Javier Pérez", "telefono": "1144990011", "email": "javier@example.com", "certificacion": "Yoga Instructor", "activo": true }
+  ],
+   "Miembros": [
+    {
+      "tipoDeMiembroId": 1,
+      "entrenadorId": 1,
+      "nombre": "Carlos Gómez",
+      "direccion": "Av. Siempre Viva 123",
+      "telefono": "1144556677",
+      "fechaNacimiento": "1990-05-20T00:00:00",
+      "tipoDeMiembro": {
+        "descripcion": "Regular",
+        "porcentajeDescuento": 0
+      },
+      "entrenador": {
+        "entrenadorId": 1,
+        "nombre": "Lucía Torres",
+        "telefono": "1144778899",
+        "email": "lucia@example.com",
+        "certificacion": "CrossFit Level 1",
+        "activo": true
+      },
+      "email": "carlos@example.com",
+      "foto": "https://i.pravatar.cc/150?img=1",
+      "eliminado": false
+    }
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Ana Martínez",
+  //     "direccion": "Calle Falsa 456",
+  //     "telefono": "1144889900",
+  //     "fechaNacimiento": "1985-10-15T00:00:00",
+  //     "tipoDeMiembro": {
+  //       "descripcion": "Premium",
+  //       "porcentajeDescuento": 10
+  //     },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "ana@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=2",
+  //     "eliminado": false
+  //   },
+  //    {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Carlos Gómez",
+  //     "direccion": "Av. Siempre Viva 123",
+  //     "telefono": "1144556677",
+  //     "fechaNacimiento": "1990-05-20T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "carlos@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=1",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Ana Martínez",
+  //     "direccion": "Calle Falsa 456",
+  //     "telefono": "1144889900",
+  //     "fechaNacimiento": "1985-10-15T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "ana@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=2",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Marcos Díaz",
+  //     "direccion": "Av. Libertador 200",
+  //     "telefono": "1144112233",
+  //     "fechaNacimiento": "1992-03-10T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "marcos@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=3",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Laura Gómez",
+  //     "direccion": "Calle Mendoza 789",
+  //     "telefono": "1144223344",
+  //     "fechaNacimiento": "1988-07-22T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "laura@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=4",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Tomás Ríos",
+  //     "direccion": "Av. Córdoba 350",
+  //     "telefono": "1144334455",
+  //     "fechaNacimiento": "1995-11-05T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "tomas@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=5",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Sofía Castillo",
+  //     "direccion": "Calle Belgrano 123",
+  //     "telefono": "1144445566",
+  //     "fechaNacimiento": "1991-02-18T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "sofia@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=6",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Diego Fernández",
+  //     "direccion": "Av. San Martín 555",
+  //     "telefono": "1144556677",
+  //     "fechaNacimiento": "1989-09-30T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "diego@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=7",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Claudia Herrera",
+  //     "direccion": "Calle Paraná 98",
+  //     "telefono": "1144667788",
+  //     "fechaNacimiento": "1987-06-12T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "claudia@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=8",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Martín López",
+  //     "direccion": "Av. Callao 150",
+  //     "telefono": "1144778899",
+  //     "fechaNacimiento": "1993-12-01T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "martin@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=9",
+  //     "eliminado": false
+  //   },
+  // {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Ana Martínez",
+  //     "direccion": "Calle Falsa 456",
+  //     "telefono": "1144889900",
+  //     "fechaNacimiento": "1985-10-15T00:00:00",
+  //     "tipoDeMiembro": {
+  //       "descripcion": "Premium",
+  //       "porcentajeDescuento": 10
+  //     },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "ana@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=2",
+  //     "eliminado": false
+  //   },
+  //    {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Carlos Gómez",
+  //     "direccion": "Av. Siempre Viva 123",
+  //     "telefono": "1144556677",
+  //     "fechaNacimiento": "1990-05-20T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "carlos@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=1",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Ana Martínez",
+  //     "direccion": "Calle Falsa 456",
+  //     "telefono": "1144889900",
+  //     "fechaNacimiento": "1985-10-15T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "ana@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=2",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Marcos Díaz",
+  //     "direccion": "Av. Libertador 200",
+  //     "telefono": "1144112233",
+  //     "fechaNacimiento": "1992-03-10T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "marcos@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=3",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Laura Gómez",
+  //     "direccion": "Calle Mendoza 789",
+  //     "telefono": "1144223344",
+  //     "fechaNacimiento": "1988-07-22T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "laura@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=4",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Tomás Ríos",
+  //     "direccion": "Av. Córdoba 350",
+  //     "telefono": "1144334455",
+  //     "fechaNacimiento": "1995-11-05T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "tomas@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=5",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Sofía Castillo",
+  //     "direccion": "Calle Belgrano 123",
+  //     "telefono": "1144445566",
+  //     "fechaNacimiento": "1991-02-18T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "sofia@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=6",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Diego Fernández",
+  //     "direccion": "Av. San Martín 555",
+  //     "telefono": "1144556677",
+  //     "fechaNacimiento": "1989-09-30T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "diego@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=7",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 2,
+  //     "entrenadorId": 2,
+  //     "nombre": "Claudia Herrera",
+  //     "direccion": "Calle Paraná 98",
+  //     "telefono": "1144667788",
+  //     "fechaNacimiento": "1987-06-12T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Premium", "porcentajeDescuento": 10 },
+  //     "entrenador": {
+  //       "entrenadorId": 2,
+  //       "nombre": "Javier Pérez",
+  //       "telefono": "1144990011",
+  //       "email": "javier@example.com",
+  //       "certificacion": "Yoga Instructor",
+  //       "activo": true
+  //     },
+  //     "email": "claudia@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=8",
+  //     "eliminado": false
+  //   },
+  //   {
+  //     "tipoDeMiembroId": 1,
+  //     "entrenadorId": 1,
+  //     "nombre": "Martín López",
+  //     "direccion": "Av. Callao 150",
+  //     "telefono": "1144778899",
+  //     "fechaNacimiento": "1993-12-01T00:00:00",
+  //     "tipoDeMiembro": { "descripcion": "Regular", "porcentajeDescuento": 0 },
+  //     "entrenador": {
+  //       "entrenadorId": 1,
+  //       "nombre": "Lucía Torres",
+  //       "telefono": "1144778899",
+  //       "email": "lucia@example.com",
+  //       "certificacion": "CrossFit Level 1",
+  //       "activo": true
+  //     },
+  //     "email": "martin@example.com",
+  //     "foto": "https://i.pravatar.cc/150?img=9",
+  //     "eliminado": false
+    //}
+
+  ]
+}

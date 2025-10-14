@@ -3,36 +3,36 @@
     <h2>Registrar nuevo miembro</h2>
 
     <label for="nombre">Nombre completo:</label>
-    <input type="text" id="nombre" placeholder="Ej: Carlos Gómez" required />
+    <input type="text" id="nombre" name="nombre" placeholder="Ej: Carlos Gómez" required />
 
     <label for="direccion">Dirección:</label>
-    <input type="text" id="direccion" placeholder="Ej: Av. Siempre Viva 123" required />
+    <input type="text" id="direccion" name="direccion" placeholder="Ej: Av. Siempre Viva 123" required />
 
     <label for="telefono">Teléfono:</label>
-    <input type="text" id="telefono" placeholder="Ej: 1144556677" required />
+    <input type="text" id="telefono" name="telefono" placeholder="Ej: 1144556677" required />
 
     <label for="fechaNacimiento">Fecha de nacimiento:</label>
-    <input type="date" id="fechaNacimiento" required />
+    <input type="date" id="fechaNacimiento" name="fechaNacimiento" required />
 
     <label for="email">Email:</label>
-    <input type="email" id="email" placeholder="example@gmail.com" required />
+    <input type="email" id="email" name="email" placeholder="example@gmail.com" required />
 
     <label for="entrenador">Entrenador:</label>
-    <select id="entrenador" required>
+    <select id="entrenador" name="entrenador" required>
       <option value="">Seleccionar entrenador</option>
       <!-- se llena dinámicamente -->
     </select>
 
     <label for="tipoDeMiembro">Tipo de miembro:</label>
-    <select id="tipoDeMiembro" required>
+    <select id="tipoDeMiembro" name="tipoDeMiembro" required>
       <option value="">Seleccionar tipo</option>
       <!-- se llena dinámicamente -->
     </select>
 
     <label for="cargarfoto" class="label-file">Seleccionar foto:</label>
-    <input type="file" id="cargarfoto" accept=".jpg,.png" />
+    <input type="file" id="cargarfoto" name="cargarfoto" accept=".jpg,.png" />
     <br>
-      <button class="botones-form"  type="submit">Confirmar registro</button>
+      <button class="botones-form" type="submit">Confirmar registro</button>
   </form>
 </div>
 
