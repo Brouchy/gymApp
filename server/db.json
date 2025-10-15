@@ -35,6 +35,7 @@
   ],
   "Miembros": [
     {
+      "id": "1",
       "tipoDeMiembroId": 1,
       "entrenadorId": 1,
       "nombre": "Carlos Gómez",
@@ -46,6 +47,7 @@
         "porcentajeDescuento": 0
       },
       "entrenador": {
+        "id": 2,
         "entrenadorId": 1,
         "nombre": "Lucía Torres",
         "telefono": "1144778899",
@@ -55,10 +57,10 @@
       },
       "email": "carlos@example.com",
       "foto": "https://i.pravatar.cc/150?img=1",
-      "eliminado": false,
-      "id": "faf1"
+      "eliminado": false
     },
     {
+      "id": "2",
       "tipoDeMiembroId": 2,
       "entrenadorId": 2,
       "nombre": "Ana Martínez",
@@ -79,37 +81,87 @@
       },
       "email": "ana@example.com",
       "foto": "https://i.pravatar.cc/150?img=2",
-      "eliminado": false,
-      "id": "7bb0"
-    },
-    {
-      "id": "aa23",
-      "miembroId": null,
-      "tipoDeMiembroId": 2,
-      "entrenadorId": 2,
-      "nombre": "karen",
-      "direccion": "romero",
-      "telefono": "3211442112",
-      "fechaNacimiento": "1993-01-02",
-      "foto": "",
-      "tipoDeMiembro": null,
-      "entrenador": null,
-      "email": "hernan.brouchy@gmail.com",
       "eliminado": false
     },
     {
-      "id": "e412",
-      "miembroId": null,
-      "tipoDeMiembroId": 1,
-      "entrenadorId": 1,
-      "nombre": "",
-      "direccion": "",
-      "telefono": "",
-      "fechaNacimiento": "",
+      "id": "228d",
+      "tipoDeMiembroId": 2,
+      "entrenadorId": 2,
+      "nombre": "Carlos Gómez",
+      "direccion": "Av. Siempre Viva 123",
+      "telefono": "1144556677",
+      "fechaNacimiento": "1990-05-20",
+      "foto": "",
+      "tipoDeMiembro": {
+        "descripcion": "Regular",
+        "porcentajeDescuento": 0
+      },
+      "entrenador": {
+        "id": 2,
+        "entrenadorId": 1,
+        "nombre": "Lucía Torres",
+        "telefono": "1144778899",
+        "email": "lucia@example.com",
+        "certificacion": "CrossFit Level 1",
+        "activo": true
+      },
+      "email": "carlos@example.com",
+      "eliminado": false
+    },
+    {
+      "id": "f8e2",
+      "tipoDeMiembroId": null,
+      "entrenadorId": null,
+      "nombre": "tobas",
+      "direccion": "surraco",
+      "telefono": "112333542525",
+      "fechaNacimiento": "1993-03-02",
       "foto": "",
       "tipoDeMiembro": null,
       "entrenador": null,
-      "email": "",
+      "email": "ka",
+      "eliminado": false
+    },
+    {
+      "id": "9ca0",
+      "tipoDeMiembroId": 1,
+      "entrenadorId": 1,
+      "nombre": "tobas",
+      "direccion": "surraco",
+      "telefono": "112333542525",
+      "fechaNacimiento": "1993-03-02",
+      "foto": "",
+      "tipoDeMiembro": null,
+      "entrenador": null,
+      "email": "karen.-peke@live.com",
+      "eliminado": false
+    },
+    {
+      "id": "5485",
+      "tipoDeMiembroId": 1,
+      "entrenadorId": 1,
+      "nombre": "tobas",
+      "direccion": "surraco",
+      "telefono": "112333542525",
+      "fechaNacimiento": "1993-03-02",
+      "foto": "",
+      "tipoDeMiembro": null,
+      "entrenador": null,
+      "email": "karen.-peke@live.com",
+      "eliminado": false
+    },
+    {
+      "id": "0030",
+      "tipoDeMiembroId": 1,
+      "entrenadorId": 1,
+      "nombre": "tobas",
+      "direccion": "surraco",
+      "telefono": "112333542525",
+      "fechaNacimiento": "1993-03-02",
+      "foto": "",
+      "tipoDeMiembro": null,
+      "entrenador": null,
+      "email": "karen.-peke@live.com",
       "eliminado": false
     }
   ]

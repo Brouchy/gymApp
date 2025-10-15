@@ -1,10 +1,11 @@
 import './generar-tabla-miembros.css'
 import estado from '../../store/estado';
+import { mostrarModal } from '../generar-modal-miembro/generar-modal-mimbro';
 
 export const generarTabla = (element) => {
     element.innerHTML='';
     const miembros = estado.obtenerMiembros();
-
+    console.log(miembros);
     // Crear tabla siempre que se renderice
     const tabla = document.createElement('table');
     tabla.classList.add('tabla-miembros');
@@ -41,8 +42,8 @@ export const generarTabla = (element) => {
              <td data-label="Tipo">${miembro.tipoDeMiembro?.descripcion || ''}</td>
              <td data-label="Foto"><img src="${miembro.foto}" class="img-miembro" width="50"></td>
              <td data-label="Acciones">
-                 <a href="#/" class="btn-accion editar" data-id="${miembro.idMiembro}">Editar</a>
-                 <a href="#/" class="btn-accion eliminar" data-id="${miembro.idMiembro}">Eliminar</a>
+                 <a href="#/" class="btn-editar" data-id="${miembro.miembroId}">Editar</a>
+                 <a href="#/" class="btn-eliminar" data-id="${miembro.miembroId}">Eliminar</a>
              </td>
         </tr>
         `;
@@ -50,8 +51,18 @@ export const generarTabla = (element) => {
 
     tabla.append(tablaHeaders, tablaBody);
     element.append(tabla);
-};
 
+
+    const  miembroSelectTabla=(event)=>{
+        const element= event.target.closest('.btn-editar');
+        event.preventDefault();
+        if(!element)return;
+        const id=element.getAttribute('data-id');
+        mostrarModal(id);
+        
+    }
+    tabla.addEventListener('click',miembroSelectTabla)
+};
 
 
 

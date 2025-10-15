@@ -1,14 +1,14 @@
+import { modeloMiembroAlLocalHost } from "../../mappers/miembros-a-localhost";
 import { Miembro } from "../../models/Miembro"
 
 export const guardarMiembro =(dataMiembro)=>{
     const miembro= new Miembro(dataMiembro);
-    //TODO: aqui falta mapper
+     //TODO: falta validacion de formulario
+     console.log("guardar miembro",miembro);
+    const miembroServer=modeloMiembroAlLocalHost(miembro);
+  
 
-    // if(user.id){
-    //     throw 'no implementada la actualizacion'
-    //     return;
-    // }
-    const actualizarMimebro=  crearMiembro(miembro);
+    const actualizarMimebro=  crearMiembro(miembroServer);
     return actualizarMimebro;
 }
     const crearMiembro=async (miembro)=>{
